@@ -13,7 +13,7 @@
     "http://fedora.info/definitions/v4/repository#ArchivalGroup"
   ],
   "schema:name": "Sheet 16: Experimental Design for Butterfat in Milk and Sucrose in Lemonade",
-  "schema:description": "Description of experimental design for butterfat in milk and sucrose in lemonade.\n\n### Slide text\n\nExperimental Design.\n\nButterfat in milk: 0, 1, 2, 4, 8, and 16 percent. The 0 is underlined. The slide lists 53 subjects (“53 Ss”).\n\nSucrose in lemonade: 4, 6, 8, 10, 14, 20, and 30 percent. The 4 and 10 are underlined. The slide lists 51 subjects (“51 Ss”).\n\nTwo branching diagrams show that both category scaling and magnitude estimation are used for hedonic (liking) and intensity ratings.",
+  "schema:description": "Description of experimental design for butterfat in milk and sucrose in lemonade.",
   "schema:creator": "Pangborn, Rose Marie",
   "schema:datePublished": "1955/1990",
   "schema:identifier": [

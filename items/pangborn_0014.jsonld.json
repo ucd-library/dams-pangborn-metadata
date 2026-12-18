@@ -13,7 +13,7 @@
     "http://fedora.info/definitions/v4/repository#ArchivalGroup"
   ],
   "schema:name": "Sheet 16: Sensation Magnitude and Stimulus Intensity Graph Using Linear Coordinates",
-  "schema:description": "Psychophysical functions showing how sensory magnitude increases with stimulus intensity on seven sensory dimensions.\n\n### Chart description\n\nFigure 1.3. Two stacked plots show how sensory magnitude increases with stimulus intensity across seven sensory dimensions. Both axes are linear. The horizontal axis is labeled stimulus intensity, with labeled ticks 0 to 40 in steps of 5. The vertical axis is labeled sensation magnitude, with labeled ticks 0, 5, 10, and 15 in each panel.\n\nIn the upper plot, handgrip effort and warmth over a small area rise most steeply, followed by the taste of sodium chloride (sip) and vocal effort. Length of lines rises approximately linearly. Warmth over a large area and loudness of a 3,150 Hz tone rise more gradually and flatten toward the right. Their onset points also fall farther to the right than those of the steeper curves.\n\nThe lower plot compares the taste of sodium chloride (flow), short-duration brightness, and long-duration brightness. All rise as intensity increases, with the sodium chloride curve rising fastest. Long-duration brightness rises most slowly and levels off at a sensation magnitude of roughly 13–14.",
+  "schema:description": "Psychophysical functions showing how sensory magnitude increases with stimulus intensity on seven sensory dimensions.",
   "schema:creator": "Pangborn, Rose Marie",
   "schema:datePublished": "1955/1990",
   "schema:identifier": [

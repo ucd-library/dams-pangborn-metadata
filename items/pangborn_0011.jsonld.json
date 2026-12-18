@@ -13,7 +13,7 @@
     "http://fedora.info/definitions/v4/repository#ArchivalGroup"
   ],
   "schema:name": "Sheet 16: Modified Wine Scale for Enteral Supplements",
-  "schema:description": "Criteria and their scores relating to appearance, body, flavor, sweetness, and finish as applied to enteral supplements.\n\n### Slide text\n\nModified Wine Scale for Enteral Supplements.\n\nAppearance: 0, unattractive. 1, acceptable. 2, pleasing.\n\nBody (also bouquet): 0, unpleasant. 1, tolerable. 2, attractive features. 3, very pleasing.\n\nFlavor: 0, vile, undrinkable. 1, barely drinkable. 2, unpleasant, but drinkable. 3, neutral. 4, not great, but easy to get down. 5, pleasant. 6, delicious.\n\nSweetness: 0, not sweet. 1, much too sweet. 2, much too sweet. 3, much too sweet. 4, just sweet enough. Scores 1 through 3 carry the same wording on the slide.\n\nFinish (3 points).\n\nSource printed on slide: J. Parenteral & Enteral Nutri. 10, 5, 490, 1986.",
+  "schema:description": "Criteria and their scores relating to appearance, body, flavor, sweetness, and finish as applied to enteral supplements.",
   "schema:creator": "Pangborn, Rose Marie",
   "schema:datePublished": "1955/1990",
   "schema:identifier": [

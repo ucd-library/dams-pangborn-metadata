@@ -13,7 +13,7 @@
     "http://fedora.info/definitions/v4/repository#ArchivalGroup"
   ],
   "schema:name": "Sheet 16: Perceived Intensity and Concentration Graph",
-  "schema:description": "Line graph of power functions showing perceived intensity as a function of concentration for three hypothetical taste substances.\n\n### Chart description\n\nFigure 1 plots perceived intensity (psi) against concentration (phi) for hypothetical taste substances A, B, and C. Both axes run from 0 to 3 with ticks at whole numbers. The three curves meet at the origin and at concentration 1, perceived intensity 1.\n\nFor A, perceived intensity equals concentration raised to the power 0.5. The curve climbs rapidly at first and flattens as concentration increases (compression). For B, the exponent is 1.0 and the response is a straight diagonal. For C, the exponent is 1.5, so the curve gets steeper as concentration increases (expansion). Beyond concentration 1, C is highest, B is in the middle, and A is lowest.\n\nThe figure caption credits Bartoshuk, reference 28.",
+  "schema:description": "Line graph of power functions showing perceived intensity as a function of concentration for three hypothetical taste substances.",
   "schema:creator": "Pangborn, Rose Marie",
   "schema:datePublished": "1955/1990",
   "schema:identifier": [

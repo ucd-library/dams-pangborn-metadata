@@ -13,7 +13,7 @@
     "http://fedora.info/definitions/v4/repository#ArchivalGroup"
   ],
   "schema:name": "Sheet 16: Flavor Quality Scores for Edible Oils",
-  "schema:description": "Score criteria and flavor descriptions for edible oils testing.\n\n### Slide text\n\nFlavor Quality Scores for Edible Oils.\n\n10, completely bland. 9, flavor trace, but not recognizable. 8, slightly nutty, sweet, bacony. 7, slightly beany, hydrogenated. 6, slightly raw, oxidized, musty, weedy, burnt.\n\n5, slightly reverted, rubbery, watermelon. 4, slightly rancid, painty. 3, slightly fishy, buggy. 2, intensive objectionable flavors. 1, repulsive flavors.",
+  "schema:description": "Score criteria and flavor descriptions for edible oils testing.",
   "schema:creator": "Pangborn, Rose Marie",
   "schema:datePublished": "1955/1990",
   "schema:identifier": [

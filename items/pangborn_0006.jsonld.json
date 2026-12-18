@@ -13,7 +13,7 @@
     "http://fedora.info/definitions/v4/repository#ArchivalGroup"
   ],
   "schema:name": "Sheet 16: Score Criteria for Unidentified Consumable",
-  "schema:description": "Range of 1-30 criteria that includes descriptions such as \"barely detectable off notes\" and \"control, or as good as control.\"\n\n### Slide text\n\nThe slide lists scores in descending order from 30 to 1. The descriptions are centered beside groups of scores.\n\n30–26: Control, or as good as control.\n\n25–21: Not quite as good as control.\n\n20–16: Barely detectable off notes (stimulus threshold).\n\n15–11: Slight off notes (recognition threshold).\n\n10–6: Readily detectable off notes.\n\n5–1: Strong off notes.",
+  "schema:description": "Range of 1-30 criteria that includes descriptions such as \"barely detectable off notes\" and \"control, or as good as control.\"",
   "schema:creator": "Pangborn, Rose Marie",
   "schema:datePublished": "1955/1990",
   "schema:identifier": [
