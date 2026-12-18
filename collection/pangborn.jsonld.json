@@ -28,5 +28,8 @@
   },
   "ucdlib:hasLabel": {
     "@id": "@base:/labels"
-  }
+  },
+  "schema:identifier": [
+    "ark:/87293/d35718003"
+  ]
 }
