@@ -1,0 +1,32 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Collection",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Rose Marie Pangborn Sensory Science Slides",
+  "schema:description": "These 17 teaching slides from Box 1A, Sheet 16 illustrate sensory evaluation methods. They include scorecards for milk, butter, apples, edible oils, and wine, along with graphs and experiments on how people rate the intensity of sensations.\n\nRose Marie Pangborn (1932-1990) was a distinguished and beloved UC Davis professor and pioneering sensory scientist who is internationally considered the founder of modern sensory science. Pangborn is recognized for her contributions regarding taste responsiveness and food acceptance, including meticulous analysis of food selection related to human behavior, culture, and other experiential antecedents. She was also highly regarded for her rigorous teaching standards and support of her students.\n\nPangborn’s father, Leo J. Valdes, immigrated from Chihuahua, Mexico to Las Cruces, New Mexico, where he met Pangborn’s mother, Rosalie Page, who was born there. Pangborn was also born in Las Cruces and completed her Bachelor of Science degree in Home Economics at New Mexico State University and Master of Science at Iowa State University. She joined the Department of Food Technology at UC Davis in 1955 (became Department of Food Science and Technology in 1959), and was the first woman to be a faculty member in the department. Pangborn also served as Associate Dean in the College of Agricultural and Environmental Sciences between 1972-74. In 1978, she co-founded the Association for Chemoreception Sciences and was a member of several other scientific societies.\n\nOf Pangborn’s three co-authored textbooks – Principles of Sensory Evaluation of Food (1965), Food Acceptability and Nutrition (1987, presented at the interdisciplinary symposium \"Chemical Composition and Sensory Properties of Foods and Their Influence on Nutrition\"), and Evaluacion Sensorial de los Alimentos: Metodos Analiticos (1989) – Principles of Sensory Evaluation of Food served as the foundational guidebook for over twenty years of course work and research. Pangborn also authored over 200 scientific articles. She was executive co-editor of the international journal Appetite and served on the editorial boards of Journal of Nutritional Education, Chemical Senses, Journal of Food Sciences, Journal of Texture Studies, and others.\n\nPangborn’s awards and honors include the Fulbright-Hays International Scholar grant, William V. Cruess Award (Institute of Food Technologists); Fellow, Institute of Food Technologists; Honorary Doctorate in Food Science (University of Helsinki); Harold Macy Award (Minnesota Section, Institute of Food Technologists); Pioneer Award (American Society for Testing and Materials).\n\nIn 1993, the first Pangborn Sensory Science Symposium was held in Finland. A biennial conference, the 16th symposium was held in Philadelphia in 2025. The separate [Rose Marie Pangborn Tribute Collection](https://library.ucdavis.edu/archives-and-special-collections/collection/rose-marie-pangborn-tribute-collection/) includes interviews with individuals associated with Pangborn and other materials. In addition, some of Pangborn’s lectures are available to view on the UC Davis Library YouTube channel.",
+  "schema:temporalCoverage": "1955/1990",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/2003714"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1853559"
+    }
+  ],
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:image": {
+    "@id": "@base:/thumbnail.jpg"
+  },
+  "ucdlib:hasLabel": {
+    "@id": "@base:/labels"
+  }
+}

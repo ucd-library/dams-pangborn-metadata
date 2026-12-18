@@ -1,0 +1,45 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Sheet 16: Wine Common Sense",
+  "schema:description": "Text discussing sensory experiment design and score variation.\n\n### Slide text\n\nWine Common Sense.\n\n“The experiments analyzed here involved the use of a single composite score (20-point scale) purportedly reflecting wine quality. Since quality is an inherently multidimensional construct there is obviously scope for considerable variation in a composite score and this is supported by the results reported here.\n\n“However, sensory experiments are increasingly being based on the assessment of single attributes, each such attribute being subjected to a separate analysis of variance.\n\n“There is less room for variation when only a single attribute is involved, although the usual factors affecting the physiological and psychological responses of judges (e.g., inherited sensitivity, environment, motivation, experience, training and so on) will still operate.\n\n“Nonetheless, one would expect judges to be more homogenous in their evaluation of single attributes.”\n\nSource printed on slide: Brien et al., J. Food Science 52 (5), 1273, 1987.",
+  "schema:creator": "Pangborn, Rose Marie",
+  "schema:datePublished": "1955/1990",
+  "schema:identifier": [
+    "0010"
+  ],
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/2003714"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1853559"
+    }
+  ],
+  "schema:contributor": {
+    "@id": "http://id.worldcat.org/fast/1853559"
+  },
+  "schema:genre": {
+    "@id": "http://id.worldcat.org/fast/1423858"
+  },
+  "schema:inLanguage": "en",
+  "dcterms:source": "Box 1A, Sheet 16, Slide 0010",
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:image": {
+    "@id": "@base:/Pangborn_0010.tif"
+  },
+  "schema:associatedMedia": {
+    "@id": "@base:/Pangborn_0010.tif"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@id": "",
+  "@type": [
+    "schema:ImageObject",
+    "schema:MediaObject",
+    "schema:CreativeWork"
+  ],
+  "schema:alternativeHeadline": "A.D.S.A. butter score card listing flavor and texture defects, with separate points for color, salt, and packaging.",
+  "ebucore:filename": "Pangborn_0002.tif",
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:position": "001"
+}

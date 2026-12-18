@@ -1,0 +1,8 @@
+*
+!.gitignore
+!LICENSE
+!*/
+!*.jsonld.json
+!*.md
+/work/
+/outputs/

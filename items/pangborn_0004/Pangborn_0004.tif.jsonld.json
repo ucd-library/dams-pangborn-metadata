@@ -1,0 +1,19 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@id": "",
+  "@type": [
+    "schema:ImageObject",
+    "schema:MediaObject",
+    "schema:CreativeWork"
+  ],
+  "schema:alternativeHeadline": "Golden Delicious apple score card grouping flavor descriptions for unripe, ripe, and overripe apples.",
+  "ebucore:filename": "Pangborn_0004.tif",
+  "ebucore:hasMimeType": "image/tiff",
+  "schema:position": "001"
+}

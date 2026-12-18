@@ -1,0 +1,45 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Sheet 16: Number of Subjects and Gender Line Graph",
+  "schema:description": "Line graph with Y axis labeled \"Number of Subjects\" and an unlabeled X axis. Two lines of the graph represent results from women and men.\n\n### Chart description\n\nThe vertical axis is labeled “Number of Subjects” and reaches 70. The horizontal axis shows intervals from 4–6 to 39–40 with no label or units. The two series are labeled Women and Men at their right ends.\n\nThe women’s line peaks first near 56 at 13–14, drops to about 41 at 17–18, and rises to about 58 at 21–22. The men’s line rises to its highest point, about 66 at 27–28. The lines cross near 23–24 at about 47 subjects. Both series fall to near zero at their right endpoints.\n\nApproximate counts read from the plot. Each entry gives the interval, then women, then men. A series with no visible point is identified as not plotted.\n\n4–6: 2, not plotted. 7–8: 8, not plotted. 9–10: 19, 1. 11–12: 31, 1. 13–14: 56, 6. 15–16: 42, 13. 17–18: 41, 14. 19–20: 56, 18. 21–22: 58, 32. 23–24: 47, 47. 25–26: 38, 57. 27–28: 22, 66. 29–30: 10, 63. 31–32: 6, 52. 33–34: 1, 42. 35–36: 1, 13. 37–38: not plotted, 3. 39–40: not plotted, 1.",
+  "schema:creator": "Pangborn, Rose Marie",
+  "schema:datePublished": "1955/1990",
+  "schema:identifier": [
+    "0012"
+  ],
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/2003714"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1853559"
+    }
+  ],
+  "schema:contributor": {
+    "@id": "http://id.worldcat.org/fast/1853559"
+  },
+  "schema:genre": {
+    "@id": "http://id.worldcat.org/fast/1423858"
+  },
+  "schema:inLanguage": "en",
+  "dcterms:source": "Box 1A, Sheet 16, Slide 0012",
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:image": {
+    "@id": "@base:/Pangborn_0012.tif"
+  },
+  "schema:associatedMedia": {
+    "@id": "@base:/Pangborn_0012.tif"
+  }
+}

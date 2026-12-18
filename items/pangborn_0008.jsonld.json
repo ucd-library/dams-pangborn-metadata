@@ -1,0 +1,45 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Sheet 16: Wine Scorecard",
+  "schema:description": "Score criteria that includes color, acidity, sweetness and other descriptions for wine.\n\n### Slide text\n\nWine Scorecard.\n\nAppearance, up to 2 points: cloudy 0, clear 1, brilliant 2.\n\nColor, up to 2 points: distinctly off 0, slightly off 1, correct 2.\n\nBouquet, up to 4 points: vinous 1, distinct but not varietal 2, varietal 3. Subtract 1 or 2 for off-odors, add 1 for bottle bouquet.\n\nVinegary, up to 2 points: obvious 0, slight 1, none 2.\n\nTotal acidity, up to 2 points: distinctly low or high 0, slightly high or low 1, normal or well-balanced 2.\n\nSweetness, up to 1 point: too high or low 0, normal 1.\n\nBody, up to 1 point: too high or low 0, normal 1.\n\nFlavor: distinctly abnormal 0, slightly abnormal 1, normal 2.\n\nBitterness, up to 2 points: distinctly high 0, slightly high 1, normal 2.\n\nGeneral quality, up to 2 points: lacking 0, slight 1, impressive 2.\n\nTotal: 20. Overall ratings: outstanding quality, fine wines 17–20. Sound commercial wine 13–16. Commercial with noticeable defect 9–12. Common, poor 6–8. Unsatisfactory 1–5.",
+  "schema:creator": "Pangborn, Rose Marie",
+  "schema:datePublished": "1955/1990",
+  "schema:identifier": [
+    "0008"
+  ],
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/2003714"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1853559"
+    }
+  ],
+  "schema:contributor": {
+    "@id": "http://id.worldcat.org/fast/1853559"
+  },
+  "schema:genre": {
+    "@id": "http://id.worldcat.org/fast/1423858"
+  },
+  "schema:inLanguage": "en",
+  "dcterms:source": "Box 1A, Sheet 16, Slide 0008",
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:image": {
+    "@id": "@base:/Pangborn_0008.tif"
+  },
+  "schema:associatedMedia": {
+    "@id": "@base:/Pangborn_0008.tif"
+  }
+}

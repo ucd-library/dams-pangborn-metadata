@@ -1,0 +1,45 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Sheet 16: Sensation Magnitude and Stimulus Intensity Graph Using Logarithmic Coordinates",
+  "schema:description": "Psychophysical functions showing how perceived magnitude increases with stimulus intensity on seven sensory dimensions.\n\n### Chart description\n\nFigure 1.2. Two stacked plots show perceived magnitude increasing with stimulus intensity across seven sensory dimensions. The axes are labeled stimulus intensity (horizontal) and sensation magnitude (vertical). Both axes use logarithmic scales. Horizontal ticks are powers of ten from 10 to the power 0 through 10 to the power 8. Vertical labels run from 10 to the power 0 through 10 to the power 3 in both panels.\n\nUpper plot, from steepest to shallowest, with exponents from the caption: handgrip effort, 1.7. Warmth over a small area, 1.5. Taste of sodium chloride (sip), 1.3. Vocal effort, 1.2. Length of lines, 1.0. Warmth over a large area, 0.7. Loudness of a 3,150 Hz tone, 0.67.\n\nLower plot, from steepest to shallowest: taste of sodium chloride (flow), 0.55. Short-duration brightness, 0.5. Long-duration brightness, 0.33.",
+  "schema:creator": "Pangborn, Rose Marie",
+  "schema:datePublished": "1955/1990",
+  "schema:identifier": [
+    "0015"
+  ],
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/2003714"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1853559"
+    }
+  ],
+  "schema:contributor": {
+    "@id": "http://id.worldcat.org/fast/1853559"
+  },
+  "schema:genre": {
+    "@id": "http://id.worldcat.org/fast/1423858"
+  },
+  "schema:inLanguage": "en",
+  "dcterms:source": "Box 1A, Sheet 16, Slide 0015",
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:image": {
+    "@id": "@base:/Pangborn_0015.tif"
+  },
+  "schema:associatedMedia": {
+    "@id": "@base:/Pangborn_0015.tif"
+  }
+}

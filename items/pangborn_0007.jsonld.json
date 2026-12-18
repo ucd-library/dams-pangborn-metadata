@@ -1,0 +1,45 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Sheet 16: Question: What strikes fear in the hearts of sensory scientists?",
+  "schema:description": "Answer: The Davis 20-point scale!\n\n### Slide text\n\nQuestion: What strikes fear in the hearts of sensory scientists?\n\nAnswer: The Davis 20-point scale!",
+  "schema:creator": "Pangborn, Rose Marie",
+  "schema:datePublished": "1955/1990",
+  "schema:identifier": [
+    "0007"
+  ],
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/2003714"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1853559"
+    }
+  ],
+  "schema:contributor": {
+    "@id": "http://id.worldcat.org/fast/1853559"
+  },
+  "schema:genre": {
+    "@id": "http://id.worldcat.org/fast/1423858"
+  },
+  "schema:inLanguage": "en",
+  "dcterms:source": "Box 1A, Sheet 16, Slide 0007",
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:image": {
+    "@id": "@base:/Pangborn_0007.tif"
+  },
+  "schema:associatedMedia": {
+    "@id": "@base:/Pangborn_0007.tif"
+  }
+}

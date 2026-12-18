@@ -1,0 +1,45 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Sheet 16: A.D.S.A. Butter Score Card",
+  "schema:description": "Score card listing flavor, body and texture, and color profiles for butter.\n\n### Slide text\n\nA.D.S.A. Butter Score Card. Total points: 95.\n\nFlavor: 40 points (normal range: 31–38). Descriptors: acid, bitter, briny, cheesy, coarse, cooked, feed, fishy, flat, garlic/onion, malty, metallic, musty, neutralizer, old cream, oxidized, rancid, storage, tallowy, unclean/utensil, weedy, yeasty.\n\nBody and texture: 30 points (normal range: 25–30). Descriptors: crumbly, greasy, gummy, leaky, mealy, salvy, sticky, weak.\n\nColor: 10 points. Salt: 10 points. Package: 5 points.",
+  "schema:creator": "Pangborn, Rose Marie",
+  "schema:datePublished": "1955/1990",
+  "schema:identifier": [
+    "0002"
+  ],
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/2003714"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1853559"
+    }
+  ],
+  "schema:contributor": {
+    "@id": "http://id.worldcat.org/fast/1853559"
+  },
+  "schema:genre": {
+    "@id": "http://id.worldcat.org/fast/1423858"
+  },
+  "schema:inLanguage": "en",
+  "dcterms:source": "Box 1A, Sheet 16, Slide 0002",
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:image": {
+    "@id": "@base:/Pangborn_0002.tif"
+  },
+  "schema:associatedMedia": {
+    "@id": "@base:/Pangborn_0002.tif"
+  }
+}
